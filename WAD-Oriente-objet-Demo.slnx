@@ -61,5 +61,6 @@
   <Project Path="Demo04.SurchargeOperateur/Demo04.SurchargeOperateur.csproj" />
   <Project Path="Demo05.Heritage/Demo05.Heritage.csproj" />
   <Project Path="Demo06.Polymorphisme/Demo06.Polymorphisme.csproj" Id="d491f377-4eba-48e9-8b6b-14d4dc6a74ad" />
+  <Project Path="Demo07.Abstraction/Demo07.Abstraction.csproj" Id="077a7aa7-7779-406d-8edd-957d10f4e9f8" />
   <Project Path="WAD-Oriente-objet-Demo/WAD-Oriente-objet-Demo.csproj" />
 </Solution>
