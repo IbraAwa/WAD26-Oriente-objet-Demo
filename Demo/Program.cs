@@ -1,32 +1,38 @@
-﻿
+﻿using Demo.Interfaces;
+using Demo.Models;
 
-using Demo;
+// STATIC
 
-Chat chat = new Chat
+//// pas obligatoire de crée un objet Error
+//// j'appel les propriété ou/et méthode directement avec le nom de la classe
+//Console.WriteLine($"ERROR : {Error.ChatDejaRaser}");
+
+
+// INTERFACE
+
+Pingouin pingouin = new();
+
+Aigle aigle = new();
+
+Pigeon pigeon = new();
+
+
+// ma liste va accepté toute les class qui implémente le contrat IVolant
+List<IGlisser> volants = new();
+
+
+volants.Add(pingouin);
+
+foreach (var volant in volants)
 {
-    // J'ai accédé aux propriété du chat
-    TaillePoile = 5,
-    TailleQueu = 10,
+    volant.Voler();
+}
 
+Diesel diesel = new();
 
-    // J'ai accédé aux propriété de l'animal
-    Taille = 50,
-    Poids = 5,
-    Espece = "Feliscatus", // Nom latin de l'espèce du chat
-    Age = 7
+Voiture voiture = new()
+{
+    TypeMoteur = diesel
 };
 
 
-Animal animal = new()
-{
-    Taille = 5,
-    Age = 10,
-    Espece = "Marin",
-    Poids = 15
-};
-
-animal.Crier();
-
-Console.WriteLine();
-
-chat.Crier();

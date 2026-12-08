@@ -69,6 +69,30 @@
     <Project Path="Exercices/Abstraction/EXO-03-Methode-Normale-Et-Abstraite/EXO-03-Methode-Normale-Et-Abstraite.csproj" />
     <Project Path="Exercices/Abstraction/EXO-04-Redefinir-En-Cascade/EXO-04-Redefinir-En-Cascade.csproj" />
   </Folder>
+  <Folder Name="/Exercices-Recap/8.Interface/">
+    <File Path="Exercices/Interface/LISEZ-MOI.md" />
+    <Project Path="Exercices/Interface/EXO-01-Creer-Une-Interface/EXO-01-Creer-Une-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-02-Implementer-Une-Interface/EXO-02-Implementer-Une-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-03-Plusieurs-Classes-Une-Interface/EXO-03-Plusieurs-Classes-Une-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-04-Une-Propriete-Dans-L-Interface/EXO-04-Une-Propriete-Dans-L-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-05-Implementer-Deux-Interfaces/EXO-05-Implementer-Deux-Interfaces.csproj" />
+    <Project Path="Exercices/Interface/EXO-06-Implementer-Trois-Interfaces/EXO-06-Implementer-Trois-Interfaces.csproj" />
+    <Project Path="Exercices/Interface/EXO-07-Une-Classe-Parent-Et-Une-Interface/EXO-07-Une-Classe-Parent-Et-Une-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-08-Sans-Lien-De-Parente/EXO-08-Sans-Lien-De-Parente.csproj" />
+    <Project Path="Exercices/Interface/EXO-09-Pourquoi-Pas-Dans-Le-Parent/EXO-09-Pourquoi-Pas-Dans-Le-Parent.csproj" />
+    <Project Path="Exercices/Interface/EXO-10-Une-Variable-De-Type-Interface/EXO-10-Une-Variable-De-Type-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-11-Un-Objet-Plusieurs-Interfaces/EXO-11-Un-Objet-Plusieurs-Interfaces.csproj" />
+    <Project Path="Exercices/Interface/EXO-12-Une-Liste-De-L-Interface/EXO-12-Une-Liste-De-L-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-13-Tester-Avec-Is/EXO-13-Tester-Avec-Is.csproj" />
+    <Project Path="Exercices/Interface/EXO-14-Is-Avec-Une-Variable/EXO-14-Is-Avec-Une-Variable.csproj" />
+    <Project Path="Exercices/Interface/EXO-15-Interface-En-Parametre/EXO-15-Interface-En-Parametre.csproj" />
+    <Project Path="Exercices/Interface/EXO-16-Une-Propriete-De-Type-Interface/EXO-16-Une-Propriete-De-Type-Interface.csproj" />
+    <Project Path="Exercices/Interface/EXO-17-Changer-De-Comportement/EXO-17-Changer-De-Comportement.csproj" />
+    <Project Path="Exercices/Interface/EXO-18-Une-Interface-Qui-Herite/EXO-18-Une-Interface-Qui-Herite.csproj" />
+    <Project Path="Exercices/Interface/EXO-19-Interface-Ou-Classe-Abstraite/EXO-19-Interface-Ou-Classe-Abstraite.csproj" />
+    <Project Path="Exercices/Interface/EXO-20-Synthese-Le-Zoo/EXO-20-Synthese-Le-Zoo.csproj" />
+    <Project Path="Exercices/Interface/EXO-21-Synthese-La-Maison-Connectee/EXO-21-Synthese-La-Maison-Connectee.csproj" />
+  </Folder>
   <Project Path="Demo/Demo.csproj" Id="907171aa-7f27-415e-8723-0a51f658d7d0" />
   <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
   <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />
@@ -77,5 +101,6 @@
   <Project Path="Demo05.Heritage/Demo05.Heritage.csproj" />
   <Project Path="Demo06.Polymorphisme/Demo06.Polymorphisme.csproj" Id="d491f377-4eba-48e9-8b6b-14d4dc6a74ad" />
   <Project Path="Demo07.Abstraction/Demo07.Abstraction.csproj" Id="077a7aa7-7779-406d-8edd-957d10f4e9f8" />
+  <Project Path="Demo08.Interface/Demo08.Interface.csproj" />
   <Project Path="WAD-Oriente-objet-Demo/WAD-Oriente-objet-Demo.csproj" />
 </Solution>
