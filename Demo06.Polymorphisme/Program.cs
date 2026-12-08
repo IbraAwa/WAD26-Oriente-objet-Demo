@@ -21,6 +21,7 @@ Teacher ibrahim = new Teacher()
     BirthDate = new DateTime(1999, 9, 4),
     Sector = "Dev"
 };
+
 Teacher aurelien = new Teacher()
 {
     FirstName = "Aurélien",

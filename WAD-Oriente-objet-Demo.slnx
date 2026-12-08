@@ -54,6 +54,21 @@
     <Project Path="Exercices/Heritage/EXO-09-Interdire-Avec-Sealed/EXO-09-Interdire-Avec-Sealed.csproj" />
     <Project Path="Exercices/Heritage/EXO-10-Compte-Courant-Epargne/EXO-10-Compte-Courant-Epargne.csproj" />
   </Folder>
+  <Folder Name="/Exercices-Recap/6.Polymorphisme/">
+    <File Path="Exercices/Polymorphisme/LISEZ-MOI.md" />
+    <Project Path="Exercices/Polymorphisme/EXO-01-Ranger-Dans-Le-Parent/EXO-01-Ranger-Dans-Le-Parent.csproj" />
+    <Project Path="Exercices/Polymorphisme/EXO-02-Cast-Explicite/EXO-02-Cast-Explicite.csproj" />
+    <Project Path="Exercices/Polymorphisme/EXO-03-Une-Liste-Du-Parent/EXO-03-Une-Liste-Du-Parent.csproj" />
+    <Project Path="Exercices/Polymorphisme/EXO-04-Tester-Le-Type-Avec-Is/EXO-04-Tester-Le-Type-Avec-Is.csproj" />
+    <Project Path="Exercices/Polymorphisme/EXO-05-Is-Avec-Une-Variable/EXO-05-Is-Avec-Une-Variable.csproj" />
+  </Folder>
+  <Folder Name="/Exercices-Recap/7.Abstraction/">
+    <File Path="Exercices/Abstraction/LISEZ-MOI.md" />
+    <Project Path="Exercices/Abstraction/EXO-01-Classe-Abstraite/EXO-01-Classe-Abstraite.csproj" />
+    <Project Path="Exercices/Abstraction/EXO-02-Methode-Abstraite/EXO-02-Methode-Abstraite.csproj" />
+    <Project Path="Exercices/Abstraction/EXO-03-Methode-Normale-Et-Abstraite/EXO-03-Methode-Normale-Et-Abstraite.csproj" />
+    <Project Path="Exercices/Abstraction/EXO-04-Redefinir-En-Cascade/EXO-04-Redefinir-En-Cascade.csproj" />
+  </Folder>
   <Project Path="Demo/Demo.csproj" Id="907171aa-7f27-415e-8723-0a51f658d7d0" />
   <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
   <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />

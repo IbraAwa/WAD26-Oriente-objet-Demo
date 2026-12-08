@@ -1,9 +1,8 @@
-﻿namespace Demo07.Abstraction.Models
-{
-    internal abstract class Form
-    {
-        public string Color { get; set; }
+﻿namespace Demo07.Abstraction.Models;
 
-        public abstract void Draw();
-    }
+internal abstract class Form
+{
+    public string Color { get; set; }
+
+    public abstract void Draw();
 }
