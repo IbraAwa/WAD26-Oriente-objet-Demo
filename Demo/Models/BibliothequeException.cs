@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Demo.Models;
+﻿namespace Demo.Models;
 
 // uniquement une convention
 // permet de savoir rien qu'avec le nom de la classe
