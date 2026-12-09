@@ -86,94 +86,27 @@
 
 
 
-// crée une personne
 
+
+// Exception personnalisé
 
 using Demo.Models;
 
-
-// notre try permet de lancer et rattraper des exceptions trouver par notre application
-// mais on doit quand même crée notre logique qui va lancerl 'exception
-//try
-//{
-//    Agence agence = new();
-
-
-//    Console.WriteLine("Quel est votre prénom ?");
-//    string? prenom = Console.ReadLine();
-//    ArgumentException.ThrowIfNullOrWhiteSpace(prenom);
-
-
-//    Console.WriteLine("Quel est votre age ?");
-//    int? age = int.Parse(Console.ReadLine()!);
-//    ArgumentNullException.ThrowIfNull(age);
-//    ArgumentOutOfRangeException.ThrowIfLessThanOrEqual(age.Value, 18);
-
-
-//    Console.WriteLine("Quel est votre email ?");
-//    string? email = Console.ReadLine();
-
-//    Personne personne = new(prenom, age.Value, email);
-
-//    agence.Personnes.Add(personne);
-
-
-//    foreach (var person in agence.Personnes)
-//    {
-//        Console.WriteLine($"{personne.Prenom} {personne.Age} ans, email : {personne.Email}");
-//    }
-//}
-////       ENFANT          :     PARENT
-//// ArgumentNullException : ArgumentException
-//catch(ArgumentException ex)
-//{
-//    Console.WriteLine("Exception gérée");
-//    Console.WriteLine(ex.Message);
-//}
-//catch (Exception ex)
-//{
-//    Console.WriteLine("Exception non gérée");
-//    Console.WriteLine(ex.Message);
-//}
-
-
 try
 {
-    // lancer mon système et l'arrêter quand je veux
-    Agence agence = new();
-	bool continuer = true;
-
-	while (continuer)
-	{
-        Console.WriteLine("Quel est votre prénom ?");
-        string? prenom = Console.ReadLine();
-
-        Console.WriteLine("Quel est votre age ?");
-        int? age = int.Parse(Console.ReadLine()!);
-
-        Console.WriteLine("Quel est votre email ?");
-        string? email = Console.ReadLine();
-
-        Personne personne = new(prenom, age, email);
-
-        agence.Inscrire(personne);
-
-        Console.WriteLine();
-        agence.Afficher();
-        Console.WriteLine();
-
-        Console.WriteLine("Stop program ?");
-        continuer = !bool.Parse(Console.ReadLine());
-    }
-
+    throw new LivreIndisponibleException("ISBN-1651456", DateTime.Now);
 }
-catch (ArgumentException ex)
+catch(LivreIndisponibleException ex)
 {
-    Console.WriteLine("Exception manage");
-    Console.WriteLine(ex.Message);
+    Console.WriteLine(ex.Isbn);
 }
+catch (BibliothequeException ex)
+{
+    Console.WriteLine("Manage exception");
+    Console.WriteLine(ex.Message);
+} 
 catch (Exception ex)
 {
-    Console.WriteLine("Exception none managed");
+    Console.WriteLine("Unmanage exception");
     Console.WriteLine(ex.Message);
 }
