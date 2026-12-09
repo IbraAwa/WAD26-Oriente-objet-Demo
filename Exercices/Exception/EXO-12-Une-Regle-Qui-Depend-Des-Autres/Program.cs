@@ -9,7 +9,7 @@
 //     C'est la Bibliotheque (qui connait tous les livres) qui vérifie.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Models/Agence.cs et Steps/8.UneRegleQuiDependDesAutres.cs
+//     Démo : Demo09.Exception/Models/Agence.cs et Steps/08.UneRegleQuiDependDesAutres.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Recrée la classe   Livre   de l'exo 10 (Titre, Pages, InsertTitre, InsertPages, constructeur)

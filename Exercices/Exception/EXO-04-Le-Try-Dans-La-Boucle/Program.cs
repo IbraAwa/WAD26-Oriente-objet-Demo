@@ -8,7 +8,7 @@
 //     Autour de la boucle : une erreur => on sort de la boucle, les suivants sont jamais traités.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/9.LeProgramOrchestre.cs (le commentaire « le try est DANS le while »)
+//     Démo : Demo09.Exception/Steps/09.LeProgramOrchestre.cs (le commentaire « le try est DANS le while »)
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée un tableau   string[] saisies = ["12", "douze", "7"];

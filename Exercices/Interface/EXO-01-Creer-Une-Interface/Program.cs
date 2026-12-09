@@ -10,7 +10,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Interfaces/IVolant.cs et Steps/2.CreerUneInterface.cs
+//     Démo : Demo08.Interface/Interfaces/IVolant.cs et Steps/02.CreerUneInterface.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IChanter   :

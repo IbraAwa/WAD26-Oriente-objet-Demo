@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Models/Pigeon.cs et Steps/3.ImplementerUneInterface.cs
+//     Démo : Demo08.Interface/Models/Pigeon.cs et Steps/03.ImplementerUneInterface.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   ISonner   avec la méthode   void Sonner();

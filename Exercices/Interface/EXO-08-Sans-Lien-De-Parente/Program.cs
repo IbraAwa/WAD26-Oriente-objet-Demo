@@ -10,7 +10,7 @@
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
 //     Démo : Demo08.Interface/Models/Avion.cs (   Avion : IVolant   , sans parent)
-//            et Steps/5.SansLienDeParente.cs
+//            et Steps/05.SansLienDeParente.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IFlotter   avec la méthode   void Flotter();

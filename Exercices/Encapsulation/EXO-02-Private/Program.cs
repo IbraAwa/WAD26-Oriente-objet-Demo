@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Encapsulation »
-//     Démo : Demo01.Encapsulation/Steps/2.Private.cs et Models/VoiturePrivate.cs
+//     Démo : Demo01.Encapsulation/Steps/02.Private.cs et Models/VoiturePrivate.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Coffre   avec une propriété private   Code   (string).

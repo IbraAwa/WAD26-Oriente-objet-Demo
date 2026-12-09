@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Steps/8.TesterAvecIs.cs (la « 1ère façon » avec   if (oiseau is IPlonger)   )
+//     Démo : Demo08.Interface/Steps/08.TesterAvecIs.cs (la « 1ère façon » avec   if (oiseau is IPlonger)   )
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Fruit   avec   Nom   (string).

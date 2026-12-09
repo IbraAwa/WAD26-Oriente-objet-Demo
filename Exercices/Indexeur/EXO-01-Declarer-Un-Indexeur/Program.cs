@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Indexeurs »
-//     Démo : Demo03.Indexeur/Steps/1.LesCrochets.cs et Models/Garage.cs
+//     Démo : Demo03.Indexeur/Steps/01.LesCrochets.cs et Models/Garage.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Playlist   avec une liste private de chansons :

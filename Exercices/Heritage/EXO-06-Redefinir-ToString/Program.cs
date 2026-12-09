@@ -10,7 +10,7 @@
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Classe de base universelle »
 //        et « Redéfinition de méthodes »
-//     Démo : Demo05.Heritage/Steps/3.ClasseDeBaseUniverselle.cs (la fin) et 4.RedefinirUneMethode.cs
+//     Démo : Demo05.Heritage/Steps/03.ClasseDeBaseUniverselle.cs (la fin) et 04.RedefinirUneMethode.cs
 //     Exo 04 et Exo 05
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)

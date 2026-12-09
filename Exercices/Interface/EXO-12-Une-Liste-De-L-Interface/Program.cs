@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Steps/7.UneListeDInterface.cs (   List<IVolant> volants   )
+//     Démo : Demo08.Interface/Steps/07.UneListeDInterface.cs (   List<IVolant> volants   )
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IFaireDuBruit   avec la méthode   void FaireDuBruit();

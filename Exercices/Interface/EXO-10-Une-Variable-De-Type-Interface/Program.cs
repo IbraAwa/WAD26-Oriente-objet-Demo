@@ -10,7 +10,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Steps/6.VariableDeTypeInterface.cs (   IVolant volant = new Pigeon   )
+//     Démo : Demo08.Interface/Steps/06.VariableDeTypeInterface.cs (   IVolant volant = new Pigeon   )
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IImprimer   avec la méthode   void Imprimer();

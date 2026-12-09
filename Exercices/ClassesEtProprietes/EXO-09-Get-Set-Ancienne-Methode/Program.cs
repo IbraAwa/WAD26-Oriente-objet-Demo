@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Propriétés »
-//     Démo : Demo02.ClassesEtProprietes/Steps/5.GetSetAncienneMethode.cs
+//     Démo : Demo02.ClassesEtProprietes/Steps/05.GetSetAncienneMethode.cs
 //            et Models/VoiturePrivate.cs (Kilometrage)
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)

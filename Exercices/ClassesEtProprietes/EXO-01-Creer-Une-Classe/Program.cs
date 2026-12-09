@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Classes »
-//     Démo : Demo02.ClassesEtProprietes/Steps/1.CreerUneClasse.cs et Models/Voiture.cs
+//     Démo : Demo02.ClassesEtProprietes/Steps/01.CreerUneClasse.cs et Models/Voiture.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Chat   (clic droit sur le projet > Ajouter > Classe).

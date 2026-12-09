@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Classe de base universelle »
-//     Démo : Demo05.Heritage/Steps/3.ClasseDeBaseUniverselle.cs
+//     Démo : Demo05.Heritage/Steps/03.ClasseDeBaseUniverselle.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Livre   avec   Titre   (string) et   Auteur   (string). Pas de   :   !

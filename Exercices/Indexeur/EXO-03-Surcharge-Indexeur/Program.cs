@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Indexeurs »
-//     Démo : Demo03.Indexeur/Steps/3.SurchargeIndexeur.cs et Models/Garage.cs
+//     Démo : Demo03.Indexeur/Steps/03.SurchargeIndexeur.cs et Models/Garage.cs
 //     Exo 02 : tes classes Livre et Etagere
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)

@@ -23,7 +23,7 @@ Ils suivent la démo `Demo01.Encapsulation`.
 
 | N° | Exercice | Ce qu'on apprend | Démo |
 |---|---|---|---|
-| 01 | public | tout le monde y a accès | `Demo01.Encapsulation/Steps/1.Public.cs` |
-| 02 | private | seulement dans la classe, on passe par une méthode | `Demo01.Encapsulation/Steps/2.Private.cs` |
-| 03 | internal | comme public, mais seulement dans le projet | `Demo01.Encapsulation/Steps/3.Internal.cs` |
-| 04 | protected | la classe et ses enfants | `Demo01.Encapsulation/Steps/4.Protected.cs` |
+| 01 | public | tout le monde y a accès | `Demo01.Encapsulation/Steps/01.Public.cs` |
+| 02 | private | seulement dans la classe, on passe par une méthode | `Demo01.Encapsulation/Steps/02.Private.cs` |
+| 03 | internal | comme public, mais seulement dans le projet | `Demo01.Encapsulation/Steps/03.Internal.cs` |
+| 04 | protected | la classe et ses enfants | `Demo01.Encapsulation/Steps/04.Protected.cs` |

@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Propriétés »
-//     Démo : Demo02.ClassesEtProprietes/Steps/6.GetSetNouvelleMethode.cs
+//     Démo : Demo02.ClassesEtProprietes/Steps/06.GetSetNouvelleMethode.cs
 //            et Models/VoiturePrivate.cs (Marque)
 //     Exos 06 à 09
 //

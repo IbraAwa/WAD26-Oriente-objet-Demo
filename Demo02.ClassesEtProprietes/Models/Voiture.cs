@@ -12,7 +12,7 @@ public class Voiture
 
     // la méthode
     // ce que la voiture sait faire
-    public static void Klaxonner()
+    public void Klaxonner()
     {
         Console.WriteLine("Tuuut !");
     }

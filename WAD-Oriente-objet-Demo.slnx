@@ -1,13 +1,13 @@
 <Solution>
   <Folder Name="/Exercices-Recap/" />
-  <Folder Name="/Exercices-Recap/1.Encapsulation/">
+  <Folder Name="/Exercices-Recap/01.Encapsulation/">
     <File Path="Exercices/Encapsulation/LISEZ-MOI.md" />
     <Project Path="Exercices/Encapsulation/EXO-01-Public/EXO-01-Public.csproj" />
     <Project Path="Exercices/Encapsulation/EXO-02-Private/EXO-02-Private.csproj" />
     <Project Path="Exercices/Encapsulation/EXO-03-Internal/EXO-03-Internal.csproj" />
     <Project Path="Exercices/Encapsulation/EXO-04-Protected/EXO-04-Protected.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/2.ClassesEtProprietes/">
+  <Folder Name="/Exercices-Recap/02.ClassesEtProprietes/">
     <File Path="Exercices/ClassesEtProprietes/LISEZ-MOI.md" />
     <Project Path="Exercices/ClassesEtProprietes/EXO-01-Creer-Une-Classe/EXO-01-Creer-Une-Classe.csproj" />
     <Project Path="Exercices/ClassesEtProprietes/EXO-02-Les-Proprietes/EXO-02-Les-Proprietes.csproj" />
@@ -20,7 +20,7 @@
     <Project Path="Exercices/ClassesEtProprietes/EXO-09-Get-Set-Ancienne-Methode/EXO-09-Get-Set-Ancienne-Methode.csproj" />
     <Project Path="Exercices/ClassesEtProprietes/EXO-10-Get-Set-Avec-Field/EXO-10-Get-Set-Avec-Field.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/3.Indexeur/">
+  <Folder Name="/Exercices-Recap/03.Indexeur/">
     <File Path="Exercices/Indexeur/LISEZ-MOI.md" />
     <Project Path="Exercices/Indexeur/EXO-01-Declarer-Un-Indexeur/EXO-01-Declarer-Un-Indexeur.csproj" />
     <Project Path="Exercices/Indexeur/EXO-02-Indexeur-Avec-Set/EXO-02-Indexeur-Avec-Set.csproj" />
@@ -28,7 +28,7 @@
     <Project Path="Exercices/Indexeur/EXO-04-Indexeur-Sur-Un-Dictionnaire/EXO-04-Indexeur-Sur-Un-Dictionnaire.csproj" />
     <Project Path="Exercices/Indexeur/EXO-05-Utiliser-This-Dans-La-Classe/EXO-05-Utiliser-This-Dans-La-Classe.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/4.SurchargeOperateurs/">
+  <Folder Name="/Exercices-Recap/04.SurchargeOperateurs/">
     <File Path="Exercices/SurchargeOperateurs/LISEZ-MOI.md" />
     <Project Path="Exercices/SurchargeOperateurs/EXO-01-Addition-De-Deux-Points/EXO-01-Addition-De-Deux-Points.csproj" />
     <Project Path="Exercices/SurchargeOperateurs/EXO-02-Soustraction-De-Deux-Points/EXO-02-Soustraction-De-Deux-Points.csproj" />
@@ -41,7 +41,7 @@
     <Project Path="Exercices/SurchargeOperateurs/EXO-09-Additionner-Deux-Comptes/EXO-09-Additionner-Deux-Comptes.csproj" />
     <Project Path="Exercices/SurchargeOperateurs/EXO-10-Total-Des-Soldes-Positifs/EXO-10-Total-Des-Soldes-Positifs.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/5.Heritage/">
+  <Folder Name="/Exercices-Recap/05.Heritage/">
     <File Path="Exercices/Heritage/LISEZ-MOI.md" />
     <Project Path="Exercices/Heritage/EXO-01-Heritage-Simple/EXO-01-Heritage-Simple.csproj" />
     <Project Path="Exercices/Heritage/EXO-02-Heritage-En-Cascade/EXO-02-Heritage-En-Cascade.csproj" />
@@ -54,7 +54,7 @@
     <Project Path="Exercices/Heritage/EXO-09-Interdire-Avec-Sealed/EXO-09-Interdire-Avec-Sealed.csproj" />
     <Project Path="Exercices/Heritage/EXO-10-Compte-Courant-Epargne/EXO-10-Compte-Courant-Epargne.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/6.Polymorphisme/">
+  <Folder Name="/Exercices-Recap/06.Polymorphisme/">
     <File Path="Exercices/Polymorphisme/LISEZ-MOI.md" />
     <Project Path="Exercices/Polymorphisme/EXO-01-Ranger-Dans-Le-Parent/EXO-01-Ranger-Dans-Le-Parent.csproj" />
     <Project Path="Exercices/Polymorphisme/EXO-02-Cast-Explicite/EXO-02-Cast-Explicite.csproj" />
@@ -62,14 +62,14 @@
     <Project Path="Exercices/Polymorphisme/EXO-04-Tester-Le-Type-Avec-Is/EXO-04-Tester-Le-Type-Avec-Is.csproj" />
     <Project Path="Exercices/Polymorphisme/EXO-05-Is-Avec-Une-Variable/EXO-05-Is-Avec-Une-Variable.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/7.Abstraction/">
+  <Folder Name="/Exercices-Recap/07.Abstraction/">
     <File Path="Exercices/Abstraction/LISEZ-MOI.md" />
     <Project Path="Exercices/Abstraction/EXO-01-Classe-Abstraite/EXO-01-Classe-Abstraite.csproj" />
     <Project Path="Exercices/Abstraction/EXO-02-Methode-Abstraite/EXO-02-Methode-Abstraite.csproj" />
     <Project Path="Exercices/Abstraction/EXO-03-Methode-Normale-Et-Abstraite/EXO-03-Methode-Normale-Et-Abstraite.csproj" />
     <Project Path="Exercices/Abstraction/EXO-04-Redefinir-En-Cascade/EXO-04-Redefinir-En-Cascade.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/8.Interface/">
+  <Folder Name="/Exercices-Recap/08.Interface/">
     <File Path="Exercices/Interface/LISEZ-MOI.md" />
     <Project Path="Exercices/Interface/EXO-01-Creer-Une-Interface/EXO-01-Creer-Une-Interface.csproj" />
     <Project Path="Exercices/Interface/EXO-02-Implementer-Une-Interface/EXO-02-Implementer-Une-Interface.csproj" />
@@ -93,7 +93,7 @@
     <Project Path="Exercices/Interface/EXO-20-Synthese-Le-Zoo/EXO-20-Synthese-Le-Zoo.csproj" />
     <Project Path="Exercices/Interface/EXO-21-Synthese-La-Maison-Connectee/EXO-21-Synthese-La-Maison-Connectee.csproj" />
   </Folder>
-  <Folder Name="/Exercices-Recap/9.Exception/">
+  <Folder Name="/Exercices-Recap/09.Exception/">
     <File Path="Exercices/Exception/LISEZ-MOI.md" />
     <Project Path="Exercices/Exception/EXO-01-Le-Crash/EXO-01-Le-Crash.csproj" />
     <Project Path="Exercices/Exception/EXO-02-Try-Catch/EXO-02-Try-Catch.csproj" />
@@ -109,6 +109,31 @@
     <Project Path="Exercices/Exception/EXO-12-Une-Regle-Qui-Depend-Des-Autres/EXO-12-Une-Regle-Qui-Depend-Des-Autres.csproj" />
     <Project Path="Exercices/Exception/EXO-13-Synthese-Le-Program-Orchestre/EXO-13-Synthese-Le-Program-Orchestre.csproj" />
   </Folder>
+  <Folder Name="/Exercices-Recap/10.Constructeur/">
+    <File Path="Exercices/Constructeur/LISEZ-MOI.md" />
+    <Project Path="Exercices/Constructeur/EXO-01-Le-Constructeur-Par-Defaut/EXO-01-Le-Constructeur-Par-Defaut.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-02-Creer-Son-Constructeur/EXO-02-Creer-Son-Constructeur.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-03-Le-Constructeur-Oblige/EXO-03-Le-Constructeur-Oblige.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-04-Plusieurs-Constructeurs/EXO-04-Plusieurs-Constructeurs.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-05-Effet-Escalier-Deux-Classes/EXO-05-Effet-Escalier-Deux-Classes.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-06-Oublier-Le-Base/EXO-06-Oublier-Le-Base.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-07-Effet-Escalier-Trois-Classes/EXO-07-Effet-Escalier-Trois-Classes.csproj" />
+    <Project Path="Exercices/Constructeur/EXO-08-Synthese-L-Ecole/EXO-08-Synthese-L-Ecole.csproj" />
+  </Folder>
+  <Folder Name="/Laboratoires/">
+    <Project Path="Laboratoires/CourseAutomobile/CourseAutomobile.csproj" />
+    <Project Path="Laboratoires/HeroesVsMonster/HeroesVsMonster.csproj" />
+  </Folder>
+  <Folder Name="/Laboratoires/MagicUniversities/" />
+  <Folder Name="/Laboratoires/MagicUniversities/1.Facile/">
+    <File Path="Laboratoires/MagicUniversities/Facile/LISEZ-MOI.md" />
+  </Folder>
+  <Folder Name="/Laboratoires/MagicUniversities/2.Moyen/">
+    <File Path="Laboratoires/MagicUniversities/Moyen/LISEZ-MOI.md" />
+  </Folder>
+  <Folder Name="/Laboratoires/MagicUniversities/3.Dur/">
+    <File Path="Laboratoires/MagicUniversities/Dur/LISEZ-MOI.md" />
+  </Folder>
   <Project Path="Demo/Demo.csproj" Id="907171aa-7f27-415e-8723-0a51f658d7d0" />
   <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
   <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />
@@ -119,5 +144,6 @@
   <Project Path="Demo07.Abstraction/Demo07.Abstraction.csproj" Id="077a7aa7-7779-406d-8edd-957d10f4e9f8" />
   <Project Path="Demo08.Interface/Demo08.Interface.csproj" />
   <Project Path="Demo09.Exception/Demo09.Exception.csproj" />
+  <Project Path="Demo10.Constructeur/Demo10.Constructeur.csproj" />
   <Project Path="WAD-Oriente-objet-Demo/WAD-Oriente-objet-Demo.csproj" />
 </Solution>

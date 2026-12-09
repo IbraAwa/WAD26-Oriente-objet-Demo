@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Héritage simple »
-//     Démo : Demo05.Heritage/Steps/1.HeritageSimple.cs, Models/Animal.cs et Models/PoissonRouge.cs
+//     Démo : Demo05.Heritage/Steps/01.HeritageSimple.cs, Models/Animal.cs et Models/PoissonRouge.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Vehicule   avec   Marque   (string) et   VitesseMax   (int).

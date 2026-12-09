@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Encapsulation »
-//     Démo : Demo01.Encapsulation/Steps/4.Protected.cs, Models/VoitureProtected.cs et Models/Taxi.cs
+//     Démo : Demo01.Encapsulation/Steps/04.Protected.cs, Models/VoitureProtected.cs et Models/Taxi.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Animal   avec une propriété protected   Nom   (string)

@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Steps/6.VariableDeTypeInterface.cs (le canard rangé dans   IVolant   et   IPlonger   )
+//     Démo : Demo08.Interface/Steps/06.VariableDeTypeInterface.cs (le canard rangé dans   IVolant   et   IPlonger   )
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IDonnerLHeure     avec   void DonnerLHeure();

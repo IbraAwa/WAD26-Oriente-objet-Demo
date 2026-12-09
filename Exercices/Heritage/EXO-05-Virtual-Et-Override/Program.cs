@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Redéfinition de méthodes »
-//     Démo : Demo05.Heritage/Steps/4.RedefinirUneMethode.cs, Models/Animal.cs et Models/Chat.cs
+//     Démo : Demo05.Heritage/Steps/04.RedefinirUneMethode.cs, Models/Animal.cs et Models/Chat.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Instrument   avec   Nom   (string)

@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Interdire l'héritage d'une classe »
-//     Démo : Demo05.Heritage/Steps/8.InterdireLHeritage.cs et Models/Chat.cs
+//     Démo : Demo05.Heritage/Steps/08.InterdireLHeritage.cs et Models/Chat.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Telephone   avec   Marque   (string)

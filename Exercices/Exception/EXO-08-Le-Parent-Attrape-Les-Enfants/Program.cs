@@ -8,7 +8,7 @@
 //     Un seul   catch (ArgumentException)   va attraper trois exceptions différentes.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/6.LaFamilleDesExceptions.cs
+//     Démo : Demo09.Exception/Steps/06.LaFamilleDesExceptions.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Tout en bas de Program.cs (comme   Continuer()   dans le Program.cs des démos),

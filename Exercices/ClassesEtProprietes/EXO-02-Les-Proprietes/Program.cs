@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Propriétés »
-//     Démo : Demo02.ClassesEtProprietes/Steps/2.ProprietesEtAccolades.cs
+//     Démo : Demo02.ClassesEtProprietes/Steps/02.ProprietesEtAccolades.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Personne   avec deux propriétés :   Prenom   (string) et   Age   (int).

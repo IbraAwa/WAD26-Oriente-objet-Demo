@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Encapsulation »
-//     Démo : Demo02.ClassesEtProprietes/Steps/3.PourquoiEncapsuler.cs
+//     Démo : Demo02.ClassesEtProprietes/Steps/03.PourquoiEncapsuler.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Produit   avec   Nom   (string) et   Prix   (decimal), en simple { get; set; }.

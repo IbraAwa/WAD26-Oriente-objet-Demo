@@ -8,7 +8,7 @@
 //     et comprendre pourquoi   catch (Exception)   doit toujours être le DERNIER.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/3.PlusieursCatch.cs
+//     Démo : Demo09.Exception/Steps/03.PlusieursCatch.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée un tableau   string[] notes = ["15", "douze", "8"];

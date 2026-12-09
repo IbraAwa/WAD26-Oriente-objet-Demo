@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Héritage simple »
-//     Démo : Demo05.Heritage/Steps/2.HeritageEnCascade.cs, Models/Chat.cs et Models/FelixCastus.cs
+//     Démo : Demo05.Heritage/Steps/02.HeritageEnCascade.cs, Models/Chat.cs et Models/FelixCastus.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Animal   avec   Nom   (string)

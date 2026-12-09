@@ -23,13 +23,13 @@ Ils suivent la démo `Demo05.Heritage`. On reste sur ce qu'on a vu dans les dém
 
 | N° | Exercice | Mot-clé | Ce qu'on apprend | Démo |
 |---|---|---|---|---|
-| 01 | Héritage simple | `:` | l'enfant récupère les propriétés du parent, pas l'inverse | `Steps/1.HeritageSimple.cs` |
-| 02 | Héritage en cascade | `:` | les méthodes aussi descendent, un seul parent par classe | `Steps/2.HeritageEnCascade.cs` |
-| 03 | private set ou protected set ? | `protected` | l'encapsulation reste : un `private`, même l'enfant n'y touche pas | `Demo01.Encapsulation/Steps/4.Protected.cs` |
-| 04 | La classe object | `object` | toutes les classes héritent de object : ToString, GetType, Equals | `Steps/3.ClasseDeBaseUniverselle.cs` |
-| 05 | Redéfinir une méthode | `virtual` `override` | le parent autorise, l'enfant redéfinit (ou pas) | `Steps/4.RedefinirUneMethode.cs` |
-| 06 | Redéfinir ToString() | `override` | redéfinir une méthode de object pour bien afficher un objet | `Steps/3` et `Steps/4` |
-| 07 | Appeler la version du parent | `base` | garder ce que fait le parent et rajouter son truc | `Steps/7.AppelerLaVersionDeBase.cs` |
-| 08 | Dissimuler avec new | `new` | cacher une méthode, et le piège quand la variable est du type parent | `Steps/5` et `Steps/6.DangerDeLaDissimulation.cs` |
-| 09 | Interdire avec sealed | `sealed` | bloquer une redéfinition, bloquer l'héritage d'une classe | `Steps/8.InterdireLHeritage.cs` |
+| 01 | Héritage simple | `:` | l'enfant récupère les propriétés du parent, pas l'inverse | `Steps/01.HeritageSimple.cs` |
+| 02 | Héritage en cascade | `:` | les méthodes aussi descendent, un seul parent par classe | `Steps/02.HeritageEnCascade.cs` |
+| 03 | private set ou protected set ? | `protected` | l'encapsulation reste : un `private`, même l'enfant n'y touche pas | `Demo01.Encapsulation/Steps/04.Protected.cs` |
+| 04 | La classe object | `object` | toutes les classes héritent de object : ToString, GetType, Equals | `Steps/03.ClasseDeBaseUniverselle.cs` |
+| 05 | Redéfinir une méthode | `virtual` `override` | le parent autorise, l'enfant redéfinit (ou pas) | `Steps/04.RedefinirUneMethode.cs` |
+| 06 | Redéfinir ToString() | `override` | redéfinir une méthode de object pour bien afficher un objet | `Steps/03` et `Steps/04` |
+| 07 | Appeler la version du parent | `base` | garder ce que fait le parent et rajouter son truc | `Steps/07.AppelerLaVersionDeBase.cs` |
+| 08 | Dissimuler avec new | `new` | cacher une méthode, et le piège quand la variable est du type parent | `Steps/05` et `Steps/06.DangerDeLaDissimulation.cs` |
+| 09 | Interdire avec sealed | `sealed` | bloquer une redéfinition, bloquer l'héritage d'une classe | `Steps/08.InterdireLHeritage.cs` |
 | 10 | Bank : Compte, Courant, Epargne | tout | ranger le commun dans `Compte`, garder les règles dans les enfants | projet Bank |

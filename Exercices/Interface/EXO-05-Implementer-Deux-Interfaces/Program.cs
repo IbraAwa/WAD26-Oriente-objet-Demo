@@ -11,7 +11,7 @@
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
 //     Démo : Demo08.Interface/Models/Pingouin.cs (   Pingouin : Oiseau, IPlonger, IGlisser   )
-//            et Steps/4.PlusieursInterfaces.cs
+//            et Steps/04.PlusieursInterfaces.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IAppeler          avec la méthode   void Appeler();

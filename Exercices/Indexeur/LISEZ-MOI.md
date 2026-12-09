@@ -23,8 +23,8 @@ Ils suivent la démo `Demo03.Indexeur`.
 
 | N° | Exercice | Ce qu'on apprend | Démo |
 |---|---|---|---|
-| 01 | Déclarer un indexeur | `this[int position]` avec juste un get | `Steps/1.LesCrochets.cs` |
-| 02 | Un indexeur avec get ET set | lire et remplacer avec les crochets | `Steps/2.DeclarerUnIndexeur.cs` |
-| 03 | Surcharger un indexeur | `this[string titre]` à côté de `this[int position]` | `Steps/3.SurchargeIndexeur.cs` |
+| 01 | Déclarer un indexeur | `this[int position]` avec juste un get | `Steps/01.LesCrochets.cs` |
+| 02 | Un indexeur avec get ET set | lire et remplacer avec les crochets | `Steps/02.DeclarerUnIndexeur.cs` |
+| 03 | Surcharger un indexeur | `this[string titre]` à côté de `this[int position]` | `Steps/03.SurchargeIndexeur.cs` |
 | 04 | Un indexeur sur un dictionnaire | `this[string numero]` sur un `Dictionary` private | Bank : `Entities/Banque.cs` |
 | 05 | Utiliser l'indexeur dans la classe | `this[numero]` dans `Ajouter` / `Supprimer` + exceptions | Bank : `Entities/Banque.cs` |

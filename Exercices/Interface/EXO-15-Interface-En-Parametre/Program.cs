@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Steps/9.InterfaceEnParametre.cs (   FaireDecoller(IVolant volant)   )
+//     Démo : Demo08.Interface/Steps/09.InterfaceEnParametre.cs (   FaireDecoller(IVolant volant)   )
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une interface   IAllumable   avec la méthode   void Allumer();

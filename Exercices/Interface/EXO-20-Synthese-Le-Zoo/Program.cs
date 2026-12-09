@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Models/Oiseau.cs, Models/Canard.cs et Steps/8.TesterAvecIs.cs
+//     Démo : Demo08.Interface/Models/Oiseau.cs, Models/Canard.cs et Steps/08.TesterAvecIs.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe abstraite   Animal   avec   Nom   (string) et une méthode normale   Manger()

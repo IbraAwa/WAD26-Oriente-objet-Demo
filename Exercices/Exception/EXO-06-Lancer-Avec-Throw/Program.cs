@@ -9,7 +9,7 @@
 //     Tu vas lancer toi-même une exception avec   throw   quand une règle est pas respectée.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/4.LancerUneException.cs
+//     Démo : Demo09.Exception/Steps/04.LancerUneException.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée un tableau   string[] pseudos = ["Neo", "", "Trinity", "MorpheusLeGrand"];

@@ -9,7 +9,7 @@
 //     Les règles restent dans Livre et Bibliotheque. Chacun son boulot.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/9.LeProgramOrchestre.cs
+//     Démo : Demo09.Exception/Steps/09.LeProgramOrchestre.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Recrée   Livre   (exo 10) et   Bibliotheque   (exo 12)

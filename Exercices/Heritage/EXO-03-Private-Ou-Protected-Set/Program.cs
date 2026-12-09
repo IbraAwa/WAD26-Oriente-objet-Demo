@@ -10,7 +10,7 @@
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Héritage simple »
 //        (« en respectant l'encapsulation »)
-//     Démo : Demo01.Encapsulation/Steps/4.Protected.cs et Demo02.ClassesEtProprietes (private set)
+//     Démo : Demo01.Encapsulation/Steps/04.Protected.cs et Demo02.ClassesEtProprietes (private set)
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Personnage   avec   Nom   (string) et   Experience   (int) avec un   private set.

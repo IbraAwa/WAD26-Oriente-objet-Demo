@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Indexeurs »
-//     Démo : Demo03.Indexeur/Steps/2.DeclarerUnIndexeur.cs et Models/Garage.cs
+//     Démo : Demo03.Indexeur/Steps/02.DeclarerUnIndexeur.cs et Models/Garage.cs
 //     Exo 01 : l'indexeur en lecture seule
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)

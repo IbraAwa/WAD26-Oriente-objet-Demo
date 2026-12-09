@@ -9,7 +9,7 @@
 //     Et   private set   pour que personne puisse contourner la vérif de l'extérieur.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Models/Personne.cs et Steps/7.LesReglesDansLaClasse.cs
+//     Démo : Demo09.Exception/Models/Personne.cs et Steps/07.LesReglesDansLaClasse.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Livre   avec une propriété   Titre   (string) en   { get; private set; }

@@ -8,7 +8,7 @@
 //     une erreur qui arrive PENDANT que le programme tourne, et qui l'arrête net.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/1.LeCrash.cs
+//     Démo : Demo09.Exception/Steps/01.LeCrash.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée un tableau   string[] fruits = ["pomme", "poire", "kiwi"];

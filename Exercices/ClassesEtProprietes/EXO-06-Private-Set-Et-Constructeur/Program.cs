@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : les parties « Propriétés » et « Constructeur »
-//     Démo : Demo02.ClassesEtProprietes/Steps/4.ConstructeurOuMethode.cs et Models/VoiturePrivate.cs
+//     Démo : Demo02.ClassesEtProprietes/Steps/04.ConstructeurOuMethode.cs et Models/VoiturePrivate.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Etudiant   avec   Matricule   (string) en   { get; private set; }

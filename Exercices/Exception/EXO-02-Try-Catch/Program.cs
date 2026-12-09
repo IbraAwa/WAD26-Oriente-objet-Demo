@@ -8,7 +8,7 @@
 //     Cette fois le programme plante plus : il affiche un message et il continue.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/2.TryCatch.cs
+//     Démo : Demo09.Exception/Steps/02.TryCatch.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Recrée le même tableau   string[] fruits = ["pomme", "poire", "kiwi"];

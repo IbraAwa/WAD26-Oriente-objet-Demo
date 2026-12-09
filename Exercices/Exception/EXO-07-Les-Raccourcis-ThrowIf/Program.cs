@@ -8,7 +8,7 @@
 //     C# a des raccourcis tout prêts : une ligne au lieu de quatre.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/5.LesRaccourcisThrowIf.cs
+//     Démo : Demo09.Exception/Steps/05.LesRaccourcisThrowIf.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Recopie ton code de l'exo 06 (les pseudos).

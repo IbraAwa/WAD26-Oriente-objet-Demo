@@ -9,7 +9,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Les interfaces »
-//     Démo : Demo08.Interface/Steps/1.LeProbleme.cs (le pingouin qui vole)
+//     Démo : Demo08.Interface/Steps/01.LeProbleme.cs (le pingouin qui vole)
 //            puis Models/Oiseau.cs et Models/Pigeon.cs (la solution)
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)

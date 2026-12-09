@@ -11,7 +11,7 @@
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « L'héritage » > « Dissimulation de méthodes »
 //        et « Danger de la dissimulation »
-//     Démo : Demo05.Heritage/Steps/5.DissimulerUneMethode.cs, 6.DangerDeLaDissimulation.cs et Models/PoissonRouge.cs
+//     Démo : Demo05.Heritage/Steps/05.DissimulerUneMethode.cs, 06.DangerDeLaDissimulation.cs et Models/PoissonRouge.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Oiseau   avec   Nom   (string) et deux méthodes :

@@ -8,7 +8,7 @@
 //
 //  📖 OÙ REGARDER
 //     PDF « C# · Orienté objet (C# 14) » : la partie « Encapsulation »
-//     Démo : Demo01.Encapsulation/Steps/3.Internal.cs et Models/VoitureInternal.cs
+//     Démo : Demo01.Encapsulation/Steps/03.Internal.cs et Models/VoitureInternal.cs
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une classe   Livre   avec une propriété internal   Titre   (string).

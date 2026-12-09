@@ -8,7 +8,7 @@
 //     Ici : celle que   int.Parse   lance quand le texte est pas un nombre.
 //
 //  📖 OÙ REGARDER
-//     Démo : Demo09.Exception/Steps/3.PlusieursCatch.cs (le 2ème cas avec "douze")
+//     Démo : Demo09.Exception/Steps/03.PlusieursCatch.cs (le 2ème cas avec "douze")
 //
 //  ✏️ CONSIGNES (une par une, dans l'ordre)
 //     1. Crée une variable   string saisie = "douze";
