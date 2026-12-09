@@ -93,6 +93,22 @@
     <Project Path="Exercices/Interface/EXO-20-Synthese-Le-Zoo/EXO-20-Synthese-Le-Zoo.csproj" />
     <Project Path="Exercices/Interface/EXO-21-Synthese-La-Maison-Connectee/EXO-21-Synthese-La-Maison-Connectee.csproj" />
   </Folder>
+  <Folder Name="/Exercices-Recap/9.Exception/">
+    <File Path="Exercices/Exception/LISEZ-MOI.md" />
+    <Project Path="Exercices/Exception/EXO-01-Le-Crash/EXO-01-Le-Crash.csproj" />
+    <Project Path="Exercices/Exception/EXO-02-Try-Catch/EXO-02-Try-Catch.csproj" />
+    <Project Path="Exercices/Exception/EXO-03-Attraper-Une-Exception-Precise/EXO-03-Attraper-Une-Exception-Precise.csproj" />
+    <Project Path="Exercices/Exception/EXO-04-Le-Try-Dans-La-Boucle/EXO-04-Le-Try-Dans-La-Boucle.csproj" />
+    <Project Path="Exercices/Exception/EXO-05-Plusieurs-Catch-Et-Leur-Ordre/EXO-05-Plusieurs-Catch-Et-Leur-Ordre.csproj" />
+    <Project Path="Exercices/Exception/EXO-06-Lancer-Avec-Throw/EXO-06-Lancer-Avec-Throw.csproj" />
+    <Project Path="Exercices/Exception/EXO-07-Les-Raccourcis-ThrowIf/EXO-07-Les-Raccourcis-ThrowIf.csproj" />
+    <Project Path="Exercices/Exception/EXO-08-Le-Parent-Attrape-Les-Enfants/EXO-08-Le-Parent-Attrape-Les-Enfants.csproj" />
+    <Project Path="Exercices/Exception/EXO-09-Une-Verif-Dans-Le-Constructeur/EXO-09-Une-Verif-Dans-Le-Constructeur.csproj" />
+    <Project Path="Exercices/Exception/EXO-10-Des-Methodes-Privees-Pour-Verifier/EXO-10-Des-Methodes-Privees-Pour-Verifier.csproj" />
+    <Project Path="Exercices/Exception/EXO-11-Reutiliser-La-Verif/EXO-11-Reutiliser-La-Verif.csproj" />
+    <Project Path="Exercices/Exception/EXO-12-Une-Regle-Qui-Depend-Des-Autres/EXO-12-Une-Regle-Qui-Depend-Des-Autres.csproj" />
+    <Project Path="Exercices/Exception/EXO-13-Synthese-Le-Program-Orchestre/EXO-13-Synthese-Le-Program-Orchestre.csproj" />
+  </Folder>
   <Project Path="Demo/Demo.csproj" Id="907171aa-7f27-415e-8723-0a51f658d7d0" />
   <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
   <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />
@@ -102,5 +118,6 @@
   <Project Path="Demo06.Polymorphisme/Demo06.Polymorphisme.csproj" Id="d491f377-4eba-48e9-8b6b-14d4dc6a74ad" />
   <Project Path="Demo07.Abstraction/Demo07.Abstraction.csproj" Id="077a7aa7-7779-406d-8edd-957d10f4e9f8" />
   <Project Path="Demo08.Interface/Demo08.Interface.csproj" />
+  <Project Path="Demo09.Exception/Demo09.Exception.csproj" />
   <Project Path="WAD-Oriente-objet-Demo/WAD-Oriente-objet-Demo.csproj" />
 </Solution>
