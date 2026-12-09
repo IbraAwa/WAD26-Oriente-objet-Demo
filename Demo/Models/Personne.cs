@@ -20,6 +20,7 @@ internal class Personne
     public int Age { get; set; }
 
     // doit comporter un @ et un .
+    // doit être non null et non vide
     // doit être unique comparer aux autres email
     public string Email { get; set; }
 }
