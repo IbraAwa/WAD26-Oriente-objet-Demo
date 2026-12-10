@@ -123,16 +123,20 @@
   <Folder Name="/Laboratoires/">
     <Project Path="Laboratoires/CourseAutomobile/CourseAutomobile.csproj" />
     <Project Path="Laboratoires/HeroesVsMonster/HeroesVsMonster.csproj" />
+    <Project Path="Laboratoires/HeroesVsMonster.Corrige/HeroesVsMonster.Corrige.csproj" />
   </Folder>
   <Folder Name="/Laboratoires/MagicUniversities/" />
   <Folder Name="/Laboratoires/MagicUniversities/1.Facile/">
     <File Path="Laboratoires/MagicUniversities/Facile/LISEZ-MOI.md" />
+    <Project Path="Laboratoires/MagicUniversities/Facile/MagicFacile/MagicFacile.csproj" />
   </Folder>
   <Folder Name="/Laboratoires/MagicUniversities/2.Moyen/">
     <File Path="Laboratoires/MagicUniversities/Moyen/LISEZ-MOI.md" />
+    <Project Path="Laboratoires/MagicUniversities/Moyen/MagicMoyen/MagicMoyen.csproj" />
   </Folder>
   <Folder Name="/Laboratoires/MagicUniversities/3.Dur/">
     <File Path="Laboratoires/MagicUniversities/Dur/LISEZ-MOI.md" />
+    <Project Path="Laboratoires/MagicUniversities/Dur/MagicDur/MagicDur.csproj" />
   </Folder>
   <Project Path="Demo/Demo.csproj" Id="907171aa-7f27-415e-8723-0a51f658d7d0" />
   <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
